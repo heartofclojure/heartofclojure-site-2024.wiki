@@ -4,7 +4,7 @@ We recommend sponsors to arrive no later than evening of the 17th and the progra
 
 If you are a Gold or Silver Sponsor with a table, setup times depends on where your table is. Since the program in Hal 5 starts at noon on the 18th, you have until noon to set up your sponsor table there, although attendees will come to Hal 5 starting the afternoon of Sept. 17 to check in for the conference. The program will start around 9am on Sept. 18. 
 
-## Hal 5 vs Het Depot
+## Sponsor Tables: Hal 5 vs Het Depot
 
 If you are a Silver or Gold Sponsor, you may be wondering where to have your table: How are the 2 venues are different - Het Depot vs Hal 5 - and what happens in each? 
 
@@ -12,13 +12,29 @@ They're very different. Het Depot is really a concert venue, with has theater st
 
 We'll start and end the conference with talks at Het Depot, in between we'll split between the two with a variety of sessions and activities. Talks, workshops, and other stuff. Talks will all happen at Het Depot, other activities can happen at either.
 
-Hal5 will be split into our own cafe area where people can just hang out and where we might do smaller activities like "office hours", and workshop/session spaces. Sponsor tables can be part of the cafe, you should get lots of foot traffic there.
+Hal5 will be split into our own cafe area where people can just hang out and where we might do smaller activities like "office hours", and workshop/session spaces. Sponsor tables can be part of the cafe; you should get lots of foot traffic there.
 
-At Het Depot there's a big open area (the pit) between the stage and the theater seating, where we'll put tables and chairs. Sponsor tables can go there at the sides, or in the foyer or entrance hall.
+At Het Depot there's a big open area (the pit) between the stage and the theater seating, where we'll put tables and chairs. Sponsor tables will be in the foyer or entrance hall.
 
-We still need to finalize the exact layout of the venues. Sponsors will be able to pick their spot based on their level, and then within each level based on who confirmed first.
+Though we believe Hal 5 will be more happening as it’s the workshop and community space, its main downside is that it’s closed the morning of Day 1. Being at Het Depot means that you will see every attendee, as it’s where all the speakers are presenting. 
 
-Depending on the sponsorship level, sponsors will either have a round standing table with a few tall chairs, or a bigger more typical rectangular table with chairs. You can put a rollup banner next to either, or hang a banner off the front.
+Sponsors will be able to pick their spot based on their level, and then within each level based on who confirmed first.
+
+Gold sponsors get a big table (230 cm long x 75 cm x 75 cm); silver sponsors get a small standing / bar stool table (around 80cm in diameter). Gold sponsors could choose to have a small table, if preferred. 
+
+All the big tables will be at Hal 5, due to space constraints. Small tables can be at Het Depot or Hal 5. 
+
+You’ll be able to set up your tables starting around 16:00 on Tuesday, Sept. 17. Attendees can start to register around 17:00 on Tuesday, Sept. 17. 
+
+Please let us know once you know who the main contact person for the table in Leuven is, when this person wants to set it up, and the best way to contact them while in Leuven.
+
+## Banners
+
+Don’t worry about making a new banner/flag; just bring a rollup banner or a flag that you already have. 
+
+We’d like to collect banners for Het Depot when you arrive, so that we can already set them up on Monday or latest Tuesday. 
+
+You can also mail your banners (within reason, as his car is small) to Arne in Belgium. Check your email for his address. 
 
 ## Where should I stay?
 
@@ -42,9 +58,32 @@ We'll still have a number of emails that will go out. Between now and September 
 
 To automatically stay up to date, please sign up for our newsletter, also on our homepage. (https://2024.heartofclojure.eu)
 
+## Social Media Shoutouts
+
+For the social media shoutouts, please let me know what your handles are on X and Mastodon.
+
+## A Talk presented by your company
+
+For Silver and Gold Sponsors, the host will say something like, “This talk is presented to you by AcmeCorp. AcmeCorp is a supplier of widgets for the widget industry, they are currently hiring" before a talk of your choice. 
+
+Please let us know your first, second, and third choices, and we will assign them in order of sponsorship level and date confirmed.
+
+## Lightning Talk Slot for Gold Sponsors
+
+Your talk should be interesting and relevant enough that people would voluntarily watch it, so it should not be an ad or straight sales pitch. There is a strict 5 minute cap on this.
+
+Please let me who will be giving your talk, and we’ll let you know when and where it’ll take place.
+
+## Hiring Email
+For the hiring email, tell us what you want to put in there, it should be 
+- paragraph
+- call to action link
+We'll add your logo too. 
+
 ## Discord Channels for Sponsors 
 
-We have set up #sponsor-lounge and #sponsor-helpdesk channels in our Discord channel where sponsors and organizers can chat with each other. You should have received an invite link, if not please ask. We generally prefer Discord as a communication channel, especially as the conference gets closer.
+We're using Discord to discuss event logistics, venue layout, and practical questions about swag and banners.
+We have set up #sponsor-lounge and #sponsor-helpdesk channels in our Discord channel where sponsors and organizers can chat with each other. You should have received an invite link via email. We generally prefer Discord as a communication channel, especially as the conference gets closer.
 
 We recommend you add your company name to your Discord handle for added clarity. 
 

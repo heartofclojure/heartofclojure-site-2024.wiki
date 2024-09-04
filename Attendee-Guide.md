@@ -110,7 +110,7 @@ The final schedule will be released soon. You can read session abstracts [here o
 
 ### Using the Compass App
 The **Compass App** will allow you to view the full schedule, sign up for activities, and even create your own events. To access the app:
-- Visit the [Compass App Website](https://activities.heartofclojure.eu).
+- Visit the [Compass App Website](https://compass.heartofclojure.eu/)
 - Browse the schedule, sign up for activities, or create your own events!
 - A long "siesta break" will be held on both days, giving attendees the opportunity to relax, socialize, and participate in activities.
 

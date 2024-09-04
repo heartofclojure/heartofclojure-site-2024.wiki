@@ -1,57 +1,176 @@
-**Copied from 2019, this needs updating**
+# Heart of Clojure 2024 Attendee Wiki
 
-So you got your Heart of Clojure ticket, congrats! Now it's time to start preparing for your trip. We've gathered some info to help you make the most of your trip. This is a living document, so make sure to check back before the event.
+Welcome to the **Heart of Clojure 2024 Attendee Wiki**! If you’ve got your ticket—congratulations! Below you’ll find everything you need to know to make the most of your trip to Leuven, Belgium, where this year’s event will take place from **September 18th to 19th, 2024**. We’ve included travel tips, venue details, and practical advice. This is a living document, so feel free to check back (or add!) updates. 
 
-**This is a living document. If you know the area or you have something to add that's relevant for people traveling to Belgium then don't hesitate to edit this page.**
+[This blog article "When a Plan Comes Together"](https://gaiwan.co/blog/when-a-plan-comes-together/) is a fabulous resource and describes a more detailed high level schedule that will help you prepare for the event!
 
-## Getting there
+[Gaiwan Blog](https://gaiwan.co/blog/)
 
-Heart of Clojure takes place at Hal5, which is just a short walk from Leuven train station, which is in turn a short train ride from Brussels airport.
+---
 
-The conference takes place on Friday 2 and Saturday 3 August, but there will be fringe activities happening from Thursday afternoon up to Sunday, so we recommend arriving well in time, and sticking around a bit afterwards. Why not bring a partner and combine it with an extended city trip?
+## Table of Contents
 
-[Omio](https://www.omio.com/) offers a convenient way to search for connections across different modes of transport.
+1. [Getting There](#getting-there)
+   - [By Train](#by-train)
+   - [By Plane](#by-plane)
+2. [Venues and Directions](#venues-and-directions)
+   - [Directions to Venues](#directions-to-venues)
+3. [Communication & Community](#communication--community)
+   - [Discord Access](#discord-access)
+   - [Heart of Clojure in the Fediverse](#heart-of-clojure-in-the-fediverse)
+   - [Volunteers](#volunteers)
+4. [Tickets](#tickets)
+5. [Programme & Additional Info](#programme--additional-info)
+   - [Using the Compass App](#using-the-compass-app)
+   - [Food and Drink](#food-and-drink)
+6. [Practical Information & FAQs](#practical-information)
+   - [Lockers & Storage](#lockers--storage)
+   - [SIM Cards](#sim-cards)
+   - [Paying with Card](#paying-with-card)
+7. [Things to See and Do](#things-to-see-and-do)
+   - [Belgian Beer](#belgian-beer)
+   - [Places to Visit](#places-to-visit)
 
-### By train
+---
 
-If you're traveling from a neighbouring country then we recommend taking the train, it's comfortable, environmentally friendly, and you can get some work done while the scenery rolls past. Leuven is only a few hours away from London, Amsterdam, or Paris.
+## Getting There
 
-- [Belgian Railways portal for international Tickets](https://www.b-europe.com/EN)
+Heart of Clojure 2024 will be held in **Leuven**, a beautiful city just a short train ride from Brussels. Fringe activities will take place from Wednesday, September 17th, through Sunday, September 22nd. We recommend arriving early and staying a little longer to enjoy the area!
 
-### By plane
+[Omio](https://www.omio.com/) is a useful resource for planning your trip.
 
-If you are flying in then look for tickets to Brussels Airport (airport code: BRU). Some low cost carriers will fly to Charleroi instead (also known as Brussels South, airport code: CRL). Despite the name this airport is quite a long way from Brussels, and getting to or from the airport involves getting a bus to Brussels, and then a train to Leuven, which will add an hour or two to your travel time, so fly to BRU if possible.
+### By Train
+Getting to Leuven
 
-## Schedule & activities
+If you’re coming from outside Belgium, the easiest way to reach Leuven is by train from Brussels. Whether you’re arriving from neighboring countries via Eurostar (London, Paris, etc.) or from Brussels Airport (BRU), the train is the fastest and most convenient way to get to Leuven.
 
-For talks & activities refer to the [**official guide**](https://heartofclojure.eu/guide).
+- From Brussels Airport (BRU): There’s a direct train from the airport to Leuven, which departs regularly. No need to book tickets in advance—you can buy them at the airport and simply board the first available train. The ride is quick and efficient.
+- From Brussels via Eurostar: If you’re arriving by Eurostar from London or other European cities, you’ll need to take a local train from Brussels Midi/Zuid station to Leuven. **Be aware that there are two similarly named destinations: Leuven (Louvain) and Louvain-la-Neuve. You want Leuven/Louvain.** It’s helpful to use the local train app, [SNCB](https://www.belgiantrain.be/en/travel-info/prepare-for-your-journey/use-the-sncb-app), which can provide up-to-date information on platform changes and departure times. If you’re unsure, don’t hesitate to ask the train conductor before boarding.
 
-There will be a big "siesta break" on the second day. This is time to hang out, chill, socialize, but especially to **participate in activities**.
+Tips:
 
-You can sign up for these in the [Activities app](https://activities.heartofclojure.eu). Sign up or host your own! There will also be activities on the fringe days, Thursday and Sunday.
+- Platforms can change at the last minute in Brussels, so keep an eye on the signs and use the SNCB app for reliable updates.
+- In Belgium, train destinations are typically displayed in both Flemish (Dutch) and French, so you may see Leuven or Louvain—both refer to the correct city.
+- Louvain-la-Neuve is a different location, so double-check that you’re heading to the right one!
 
-## Practical stuff
+- [Belgian Railways for International Tickets](https://www.b-europe.com/EN)
+- [Directions to Leuven Train Station](https://maps.app.goo.gl/CHwbAm1cU2LZnD5L8)
 
-### SIM cards
+### By Plane
+The closest airport is **Brussels Airport (BRU)**. Some budget airlines also fly into **Charleroi Airport (CRL)**, but this is further from Leuven and involves additional bus and train transfers. If possible, fly into BRU for convenience.
 
-EU visitors can generally use their existing plan at no extra cost. For others please consult the [prepaid SIM card wiki](https://prepaid-data-sim-card.fandom.com/wiki/Belgium). Buying a prepaid card is generally easy, but you do have to register with your passport or ID card, so you're best off going to a shop that can do that straight away.
+---
 
-### Paying with card
+## Venues and Directions
 
-Belgium falls somewhere in the middle when it comes to card-friendliness. Cards are generally accepted in supermarkets and restaurants, but often not in smaller shops and bars. The cards that are accepted vary from place to place, Maestro is most widely accepted, followed by Visa and MasterCard. American Express is generally not accepted.
+Heart of Clojure 2024 will take place across two venues:
 
-## Things to see and do
+- **Hal5**: This will host workshops and the hallway track.
+- **Het Depot**: A larger venue for keynote sessions and special events.
+
+### Directions to Venues
+Both venues are conveniently close, with a short walk of about 8 minutes between them.
+
+- [Directions to Hal5](https://maps.app.goo.gl/qCdZLBLRwq2VXJZo8)
+- [Directions to Het Depot](https://maps.app.goo.gl/fxzirQLmvTzMYLc28)
+
+---
+
+## Communication & Community
+
+### Discord Access
+[Join the official **Heart of Clojure 2024 Discord**](https://discord.gg/8zhGksmGMD) to stay updated and connect with fellow attendees. This is the best place to reach organizers quickly (just tag `@orga`) and receive the latest news and updates.
+
+### Heart of Clojure in the Fediverse! Follow us here at [`@heartofclojure@functional.cafe`](https://functional.cafe/@heartofclojure)!
+
+### Volunteers
+As a scrappy grassroots conference, we depend on the support of volunteers. Join the Discord, fill out a quick Google form, and throw yourself on the schedule! These are a preview of the roles available:
+
+- **SUPERVOLUNTEER**: I will be part of orga for one full day of the event (will rest on the other). (Ticket refunded)
+- **STEWARD**: Help keep the space tidy, answer questions, move stuff around if necessary, and attend to the reception/volunteer desk.
+- **STAGE HAND**: Help run the stage: assist hosts, wire up mics, set up laptops, run around with mics during Q&A, etc.
+- **BUILDUP & WIND-DOWN**: Help with the venue setup before and/or after the event.
+
+Links:
+- [Form edit view](https://docs.google.com/forms/d/1dxdtIyfsEufXfor5Na5iTZmzkQo4CxXRny8d-Ju1l1Y/edit)
+- [Form link for sharing](https://forms.gle/fpN3RTZFcw13UUMm8)
+- [Form Responses sheet](https://docs.google.com/spreadsheets/d/1znHV7olS7cu6oqCFzd9IsoYXNiMqblmx34PAR4mtWpc/edit?resourcekey=&gid=1551634565#gid=1551634565)
+- [Timetable sheet](https://docs.google.com/spreadsheets/d/1E0g9duD7Tx4mE2Ur_l4mzjk9FgG4UiwRspSYKHG-QEU/edit?gid=609145718#gid=609145718)
+
+---
+
+## Tickets
+Late Bird (€349) and streaming tickets (€45) are available on [Ti.to](https://ti.to/heart-of-clojure/2024).
+
+---
+
+## Programme & Additional Info
+
+The final schedule will be released soon. You can read session abstracts [here on the website](https://2024.heartofclojure.eu/programme).
+
+### Using the Compass App
+The **Compass App** will allow you to view the full schedule, sign up for activities, and even create your own events. To access the app:
+- Visit the [Compass App Website](https://activities.heartofclojure.eu).
+- Browse the schedule, sign up for activities, or create your own events!
+- A long "siesta break" will be held on both days, giving attendees the opportunity to relax, socialize, and participate in activities.
+
+### Food and Drink
+- **PLEASE BRING YOUR OWN CUTLERY IF YOU CAN!** 🙏🏼
+- Coffee, tea, and water will be available free of charge at Hal5 (limited hours).
+- Fruit (and cake) provided as snacks!
+- A buffet-style catered lunch from local restaurants will be served at Hal5 during the lunch break each day. To ensure everyone gets a chance to eat, hot trays will be refilled **for the first hour** of every lunch session.
+- Recommended local eateries:
+  - [Habibi](https://g.co/kgs/VKGY55G)
+  - [Content](https://g.co/kgs/W1ucw23)
+
+---
+
+## Practical Information & FAQ
+
+### Lockers & Storage
+Here’s where you can safely store your belongings during the event:
+- **Leuven Station**: Lockers are available at the **Station Square, south side** near the toilets.
+- **Het Depot**: Temporary lockers will be available during the event.
+- **Hal5**: No lockers are available, but you may store items at the **volunteer desk** at your own risk.
+
+### SIM Cards
+EU residents can generally use their data plans with no additional charges. For others, consider buying a prepaid SIM card. Make sure to bring an ID or passport for registration. Consult the [Prepaid SIM Card Wiki](https://prepaid-data-sim-card.fandom.com/wiki/Belgium) for details.
+
+### Paying with Card
+While Belgium is fairly card-friendly, it’s a good idea to carry some cash for smaller shops and bars. **Maestro** is widely accepted, with **Visa** and **MasterCard** available in most places. **American Express** is less commonly accepted.
+
+### What Should I Wear?
+- We are a casual conference - no need to get dressed up! Prioritize comfort but don't forget that you are amongst friends and Heart of Clojure is a great place to express yourself! Jeans, sweatshirts, sneakers are all okay! 
+**- Don't forget to check out the [compass app](#using-the-compass-app) to see what activities you may want to participate in that may require special clothing or accessories! **
+
+### Weather (updated Sep 04, 2024, subject to change)
+-September 17, 2024, in Leuven, the weather is expected to be partly cloudy, with daytime temperatures around 20°C (68°F) and dropping to 12°C (54°F) at night. There’s a low chance of rain, making it a relatively dry and comfortable day.
+
+-September 18, 2024, the weather will be similar, with highs of 20°C (68°F) and lows of 11°C (52°F). It will be a cool and pleasant day with clear skies and minimal precipitation, ideal for enjoying outdoor activities without the worry of rain ￼ ￼.
+
+**Don’t forget to bring a light jacket for the cooler evenings!**
+
+### Should I bring my laptop?
+- Maybe it's not necessary to lug your machine all the way to Het Depot- but definitely bring it if/when you plan on participating in any Hal5 workshops.
+
+---
+
+## Things to See and Do
 
 ### Belgian Beer
+Belgium is famous for its beer culture, so make sure to sample some local brews. However, please drink responsibly, as many Belgian beers are stronger than what you might be used to. We recommend savoring these at a slower pace—moderation is key!
 
-Famous the world over, Belgium's beer culture has brought forth an astonishing variety of quality beverages. We are not surprised people want to savour and enjoy these delights. If you do too, then please keep a few things in mind.
+Heart of Clojure is a professional event, so please be mindful of others, and remember that all events are covered by our [Code of Conduct](https://berlincodeofconduct.org/).
 
-Heart of Clojure may be a very relaxed conference, but it is still a professional event, so please enjoy your drinks in moderation. Some of the Belgian beers are stronger than what people coming from abroad are used to. This isn't because Belgian's love to get drunk, instead we tend to enjoy these stronger drinks at a slower pace, savouring perhaps only a glass or two in the course of an evening.
+### Places to Visit
+While in Belgium, consider visiting nearby cities like:
+- **Brussels**: The capital of Belgium with stunning architecture.
+- **Ghent**: A vibrant university town with beautiful medieval buildings.
+- **Bruges**: Often referred to as the "Venice of the North" for its picturesque canals.
+- **Antwerp**: Belgium’s second-largest city and home to a vibrant arts scene.
+- **The Ardennes**: A great spot for hiking and outdoor adventures.
 
-When going out in the evening keep in mind that there's still a next day (either a conference day or Sunday's hack day). Conferences are a lot more fun when you're not tired and hung over, and we'd love to have your inquisitive minds there sharp and fresh from the first talk to the last.
+---
 
-Finally keep in mind that Heart of Clojure and all fringe events are covered by the [Code of Conduct](https://berlincodeofconduct.org/). Please keep an eye out for each other so that everyone can enjoy the conference in safety and peace.
 
-## Where to go next
-
-There are a lot of cities and towns in Belgium worth visiting, and taking an extra day to enjoy Leuven's historic center is certainly worth it as well. Some suggestions: Brussels, Ghent, Bruges, Antwerp, or go hiking in the green hills of the Ardennes.
+We look forward to welcoming you to **Heart of Clojure 2024** in Leuven! If you have any questions or suggestions, don’t hesitate to reach out through Discord. Safe travels and see you soon!

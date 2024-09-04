@@ -130,7 +130,8 @@ The **Compass App** will allow you to view the full schedule, sign up for activi
 
 ### Lockers & Storage
 Here’s where you can safely store your belongings during the event:
-- **Leuven Station**: Lockers are available at the **Station Square, south side** near the toilets.
+- **Leuven Station**: Lockers are available at the **Station Square, south side** near the toilets. 
+- [Here are directions!](https://maps.app.goo.gl/3cP5nbg1HLiKbaWFA)
 - **Het Depot**: Temporary lockers will be available during the event.
 - **Hal5**: No lockers are available, but you may store items at the **volunteer desk** at your own risk.
 

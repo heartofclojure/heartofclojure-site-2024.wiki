@@ -79,9 +79,10 @@ Both venues are conveniently close, with a short walk of about 8 minutes between
 ## Communication & Community
 
 ### Discord Access
-[Join the official **Heart of Clojure 2024 Discord**](https://discord.gg/8zhGksmGMD) to stay updated and connect with fellow attendees. This is the best place to reach organizers quickly (just tag `@orga`) and receive the latest news and updates.
+- [Join the official **Heart of Clojure 2024 Discord**](https://discord.gg/8zhGksmGMD) to stay updated and connect with fellow attendees. This is the best place to reach organizers quickly (just tag `@orga`) and receive the latest news and updates.
 
-### Heart of Clojure in the Fediverse! Follow us here at [`@heartofclojure@functional.cafe`](https://functional.cafe/@heartofclojure)!
+### Heart of Clojure in the Fediverse! 
+- Follow us here at [`@heartofclojure@functional.cafe`](https://functional.cafe/@heartofclojure)!
 
 ### Volunteers
 As a scrappy grassroots conference, we depend on the support of volunteers. Join the Discord, fill out a quick Google form, and throw yourself on the schedule! These are a preview of the roles available:
@@ -100,7 +101,7 @@ Links:
 ---
 
 ## Tickets
-Late Bird (€349) and streaming tickets (€45) are available on [Ti.to](https://ti.to/heart-of-clojure/2024).
+- Late Bird (€349) and streaming tickets (€45) are available on [Ti.to](https://ti.to/heart-of-clojure/2024).
 
 ---
 
@@ -134,19 +135,19 @@ Here’s where you can safely store your belongings during the event:
 - **Hal5**: No lockers are available, but you may store items at the **volunteer desk** at your own risk.
 
 ### SIM Cards
-EU residents can generally use their data plans with no additional charges. For others, consider buying a prepaid SIM card. Make sure to bring an ID or passport for registration. Consult the [Prepaid SIM Card Wiki](https://prepaid-data-sim-card.fandom.com/wiki/Belgium) for details.
+- EU residents can generally use their data plans with no additional charges. For others, consider buying a prepaid SIM card. Make sure to bring an ID or passport for registration. Consult the [Prepaid SIM Card Wiki](https://prepaid-data-sim-card.fandom.com/wiki/Belgium) for details.
 
 ### Paying with Card
-While Belgium is fairly card-friendly, it’s a good idea to carry some cash for smaller shops and bars. **Maestro** is widely accepted, with **Visa** and **MasterCard** available in most places. **American Express** is less commonly accepted.
+- While Belgium is fairly card-friendly, it’s a good idea to carry some cash for smaller shops and bars. **Maestro** is widely accepted, with **Visa** and **MasterCard** available in most places. **American Express** is less commonly accepted.
 
 ### What Should I Wear?
 - We are a casual conference - no need to get dressed up! Prioritize comfort but don't forget that you are amongst friends and Heart of Clojure is a great place to express yourself! Jeans, sweatshirts, sneakers are all okay! 
 **- Don't forget to check out the [compass app](#using-the-compass-app) to see what activities you may want to participate in that may require special clothing or accessories! **
 
 ### Weather (updated Sep 04, 2024, subject to change)
--September 17, 2024, in Leuven, the weather is expected to be partly cloudy, with daytime temperatures around 20°C (68°F) and dropping to 12°C (54°F) at night. There’s a low chance of rain, making it a relatively dry and comfortable day.
+- September 17, 2024, in Leuven, the weather is expected to be partly cloudy, with daytime temperatures around 20°C (68°F) and dropping to 12°C (54°F) at night. There’s a low chance of rain, making it a relatively dry and comfortable day.
 
--September 18, 2024, the weather will be similar, with highs of 20°C (68°F) and lows of 11°C (52°F). It will be a cool and pleasant day with clear skies and minimal precipitation, ideal for enjoying outdoor activities without the worry of rain ￼ ￼.
+- September 18, 2024, the weather will be similar, with highs of 20°C (68°F) and lows of 11°C (52°F). It will be a cool and pleasant day with clear skies and minimal precipitation, ideal for enjoying outdoor activities without the worry of rain ￼ ￼.
 
 **Don’t forget to bring a light jacket for the cooler evenings!**
 

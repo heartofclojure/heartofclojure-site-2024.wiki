@@ -146,15 +146,17 @@ Here’s where you can safely store your belongings during the event:
 **- Don't forget to check out the [compass app](#using-the-compass-app) to see what activities you may want to participate in that may require special clothing or accessories! **
 
 ### Weather (updated Sep 04, 2024, subject to change)
-- September 17, 2024, in Leuven, the weather is expected to be partly cloudy, with daytime temperatures around 20°C (68°F) and dropping to 12°C (54°F) at night. There’s a low chance of rain, making it a relatively dry and comfortable day.
+- September 17, 2024, in Leuven, the weather is expected to be partly cloudy, with daytime temperatures around 20°C (68°F) and dropping to 12°C (54°F) at night. There’s a low chance of rain.
 
-- September 18, 2024, the weather will be similar, with highs of 20°C (68°F) and lows of 11°C (52°F). It will be a cool and pleasant day with clear skies and minimal precipitation, ideal for enjoying outdoor activities without the worry of rain ￼ ￼.
+- September 18, 2024, the weather will be similar, with highs of 20°C (68°F) and lows of 11°C (52°F). It will be a cool and pleasant day.
 
 **Don’t forget to bring a light jacket for the cooler evenings!**
 
 ### Should I bring my laptop?
 - Maybe it's not necessary to lug your machine all the way to Het Depot- but definitely bring it if/when you plan on participating in any Hal5 workshops.
 
+### Can I charge my laptop?
+- There is very limited opportunity to have access to outlets- so make sure to charge your devices before coming! 
 ---
 
 ## Things to See and Do

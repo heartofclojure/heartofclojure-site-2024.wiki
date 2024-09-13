@@ -65,7 +65,7 @@ The closest airport is **Brussels Airport (BRU)**. Some budget airlines also fly
 
 Heart of Clojure 2024 will take place across two venues:
 
-- **Hal5**: Community Space, here we will host workshops and the hallway track, and have space for people in the community to host their own activities (see [[Compass]]).
+- **Hal5**: Community Space, here we will host workshops and the hallway track, and have space for people in the community to host their own activities (see [[Using the Compass App]]).
 
 ![hoc2024-hal5-floorplan](https://github.com/user-attachments/assets/a689a487-c758-4d7e-a06b-b9e297a2f353)
 
@@ -137,7 +137,32 @@ The **Compass App** will allow you to view the full schedule, sign up for activi
 - Browse the schedule, sign up for activities, or create your own events!
 - A long "siesta break" will be held on both days, giving attendees the opportunity to relax, socialize, and participate in activities.
 
-### Food and Drink
+### Guidelines for Scheduling Activities
+
+All attendees are encouraged to create new activities in the Compass app. This can really be anything, anywhere. Whatever seems like a fun thing to do with a bunch of other people.
+
+At Hal 5 we have multiple zones available for this, and you'll also find these in Compass when creating an activity
+
+- Workshop Area: this is set up like a classroom, with a projector at the front. It can fit 30~40 people. Keep in mind that most of the scheduled workshops and office hours already take place here, so check the schedule before booking this place. Compass will not yet warn you when double booking a space
+- Community Space: most of the rest of the big hall is simply earmarked as "community space", there will be a screen and projector here as well, and a bunch of tables and chairs which we can re-arrange as necessary. Apart from the live performances on Wednesday evening no "official" sessions are planned here, this is all for you. Talk to the volunteers present if you need help setting up the space for whatever you have in mind
+- Big table: outside the main hall, behind the hal 5 food court, there's a long table which can seat aroung 60 people. You could have more than one activity here at the same time, you could grab one end of this to do a Birds-of-a-feather discussion for instance.
+- Outdoor seating: Outside in front of the hall we'll have tables and benches, this is just general sitting area, but you can book something here as well
+- Food court: Hal 5's own bar / foodcourt area can also be used, but this should be mostly for very small things, e.g. up to 5~6 people, since the people of the neigbourhood who come to have dinner or drinks need somewhere to sit too, same for the outside seating in front of the foodcourt entrance
+- Park/grass: in front of Hal 5 there's a big grass area, which is a park managed by the city. For stuff like yoga, or certain games this could be a great spot to meet. Wednesday afternoon the local circus school will hold a circus introduction here.
+
+### Activity Channels
+
+When creating an activity in Compass, you have the option to start a private Discord thread with all the people who sign up for your activity. We recommend making use of this, so that there's a place to community with the organizer and with each other.
+
+### Compass Contacts
+
+In Compass you will find an "Add contact" link, which brings up a QR code. If another attendee scans your QR code, then this signals that both of you would like to keep in touch. So they'll show up in your list of contacts, and you can choose which profile or contact information you want to share with people you've added. At the end of the conference you'll get a list of your contacts, with their contact details.
+
+(Note: we're still adding finishing touches to this feature)
+
+-------------
+
+## Food and Drink
 
 - Coffee, tea, and water will be available free of charge at Hal5
 - Soft drinks and beer/wine will be available for purchase (cash only, honour system, bring change if you can)
@@ -145,7 +170,7 @@ The **Compass App** will allow you to view the full schedule, sign up for activi
 - Fruit (and cake) provided as snacks!
 - Recommended local eateries:
   - [Habibi](https://g.co/kgs/VKGY55G) present both in Hal 5 and in the Diestsestraat - show your Heart of Clojure badge in the Diestsestraat to get a discount
-
+- We'll have light breakfast options available at Het Depot on both days
 
 ---
 

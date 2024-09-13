@@ -35,9 +35,7 @@ Welcome to the **Heart of Clojure 2024 Attendee Wiki**! If you’ve got your tic
 
 ## Getting There
 
-Heart of Clojure 2024 will be held in **Leuven**, a beautiful city just a short train ride from Brussels. Fringe activities will take place from Wednesday, September 17th, through Sunday, September 22nd. We recommend arriving early and staying a little longer to enjoy the area!
-
-[Omio](https://www.omio.com/) is a useful resource for planning your trip.
+Heart of Clojure 2024 will be held in **Leuven**, a beautiful city just a short train ride from Brussels. Main conference activities will take place from Tuesday afternoon, September 17th, through Thursday, September 19th, but fringe activities will likely continue into the weekend. We recommend arriving early and staying a little longer to enjoy the area!
 
 ### By Train
 Getting to Leuven
@@ -55,9 +53,11 @@ Tips:
 
 - [Belgian Railways for International Tickets](https://www.b-europe.com/EN)
 - [Directions to Leuven Train Station](https://maps.app.goo.gl/CHwbAm1cU2LZnD5L8)
+- Contrary to some neighbouring countries, Belgian trains don't have seat reservations. This also means if you miss a train you can simply hop onto the next one, tickets are valid for any train on the given route on that day (International trains like Thalys/Eurostar do have seat reservations and require a specific ticket.)
+- A "weekend ticket" gets you a return trip to any destination at 50% discount. You can leave from Friday 7pm, and return until end of day Sunday.
 
 ### By Plane
-The closest airport is **Brussels Airport (BRU)**. Some budget airlines also fly into **Charleroi Airport (CRL)**, but this is further from Leuven and involves additional bus and train transfers. If possible, fly into BRU for convenience.
+The closest airport is **Brussels Airport (BRU)**. Some budget airlines also fly into **Charleroi Airport (CRL)**, but this is further from Leuven and involves additional bus and train transfers. If possible, fly into BRU for convenience. Charleroi has also seen some strikes in recent days, which may affect your flight.
 
 ---
 
@@ -65,8 +65,10 @@ The closest airport is **Brussels Airport (BRU)**. Some budget airlines also fly
 
 Heart of Clojure 2024 will take place across two venues:
 
-- **Hal5**: This will host workshops and the hallway track.
-- **Het Depot**: A larger venue for keynote sessions and special events.
+- **Hal5**: Community Space, here we will host workshops and the hallway track.
+- **Het Depot**: A larger venue for keynote and talks
+
+![hoc2024-hal5-floorplan](https://github.com/user-attachments/assets/a689a487-c758-4d7e-a06b-b9e297a2f353)
 
 ### Directions to Venues
 Both venues are conveniently close, with a short walk of about 8 minutes between them.

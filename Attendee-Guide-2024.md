@@ -45,6 +45,19 @@ Welcome to the **Heart of Clojure 2024 Attendee Wiki**! If you’ve got your tic
 
 ---
 
+## Safety
+
+Heart of Clojure is governed by the [Berlin Code of Conduct](https://berlincodeofconduct.org/). By attending the conference you agree to have read this document, and to abide by it. Heart of Clojure is a fun and playful conference, but it is still a professional event, and we expect everyone involved including attendees, speakers, organizers, volunteers, and venue staff, to behave courteous, polite and respectful.
+
+If for whatever reason you feel unsafe, or you have a negative experience with someone pleasant, please find the nearest person with a "CREW" t-shirt, and we will do our best to help, mitigate, or mediate.
+
+You can also at any time reach out to these safety contacts, including using Signal secure messenger:
+
+- Arne Brasseur (+32 496 945563)
+- Bettina Shzu-Juraschek (+49 163 1647045)
+
+We take all reports seriously, and reserve the right to revoke people's access to the conference, or to involve local authorities.
+
 ## Getting There
 
 Heart of Clojure 2024 will be held in **Leuven**, a beautiful city just a short train ride from Brussels. Main conference activities will take place from Tuesday afternoon, September 17th, through Thursday, September 19th, but fringe activities will likely continue into the weekend. We recommend arriving early and staying a little longer to enjoy the area!

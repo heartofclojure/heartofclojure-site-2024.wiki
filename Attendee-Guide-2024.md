@@ -47,7 +47,7 @@ Welcome to the **Heart of Clojure 2024 Attendee Wiki**! If you’ve got your tic
 
 ## Safety
 
-Heart of Clojure is governed by the [Berlin Code of Conduct](https://berlincodeofconduct.org/). By attending the conference you agree to have read this document, and to abide by it. Heart of Clojure is a fun and playful conference, but it is still a professional event, and we expect everyone involved including attendees, speakers, organizers, volunteers, and venue staff, to behave courteous, polite and respectful.
+Heart of Clojure is governed by the [Berlin Code of Conduct](https://berlincodeofconduct.org/). By attending the conference you agree to have read this document, and to abide by it. Heart of Clojure is a fun and playful conference, but it is still a professional event, and we expect everyone involved including attendees, speakers, organizers, volunteers, and venue staff, to be courteous, polite and respectful.
 
 If for whatever reason you feel unsafe, or you have a negative experience with someone pleasant, please find the nearest person with a "CREW" t-shirt, and we will do our best to help, mitigate, or mediate.
 

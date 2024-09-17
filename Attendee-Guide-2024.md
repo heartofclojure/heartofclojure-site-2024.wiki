@@ -169,7 +169,9 @@ All attendees are encouraged to create new activities in the Compass app. This c
 At Hal 5 we have multiple zones available for this, and you'll also find these in Compass when creating an activity
 
 - Workshop Area: this is set up like a classroom, with a projector at the front. It can fit 30~40 people. Keep in mind that most of the scheduled workshops and office hours already take place here, so check the schedule before booking this place. Compass will not yet warn you when double booking a space
+<img width="882" alt="image" src="https://github.com/user-attachments/assets/fa01e4ca-a9d2-4862-928b-6e2a1a48de2f">
 - Community Space: most of the rest of the big hall is simply earmarked as "community space", there will be a screen and projector here as well, and a bunch of tables and chairs which we can re-arrange as necessary. Apart from the live performances on Wednesday evening no "official" sessions are planned here, this is all for you. Talk to the volunteers present if you need help setting up the space for whatever you have in mind
+<img width="1244" alt="image" src="https://github.com/user-attachments/assets/1ef72f63-2294-47d9-8473-0a684a6bb819">
 - Big table: outside the main hall, behind the hal 5 food court, there's a long table which can seat aroung 60 people. You could have more than one activity here at the same time, you could grab one end of this to do a Birds-of-a-feather discussion for instance.
 - Outdoor seating: Outside in front of the hall we'll have tables and benches, this is just general sitting area, but you can book something here as well
 - Food court: Hal 5's own bar / foodcourt area can also be used, but this should be mostly for very small things, e.g. up to 5~6 people, since the people of the neigbourhood who come to have dinner or drinks need somewhere to sit too, same for the outside seating in front of the foodcourt entrance

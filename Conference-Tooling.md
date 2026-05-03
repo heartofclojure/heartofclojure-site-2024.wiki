@@ -137,6 +137,14 @@ Pretalx was the source of truth for the speakers, from there we would generate s
 
 We pulled the speaker avatars from Pretalx, resised them for the site, and for sessions with multiple speakers, used some Clojure/Java interop code to combine them into a single image for the session.
 
-### Dynogee
+## Email
 
-We used [Dynogee](https://dynogee.com/) to generate social media images. This is a project by Martin Klepsch, who was a co-organiser of HoC in 2019, so he happily gave us access to this service. You give it a URL with a bunch of parameters (talk title, speakers, type of session, speaker image), and it'll generate a nice image that you can use a social media "unfurl".
+Despite all the dedicated tools, a lot of conference organising is just sending and answering emails. From what I remembered we had a few dedicated email accounts like speakers@ / volunteers@, this has the benefit that multiple people can log in to those accounts and see what has been said, or do some of the work of processing incoming email. I think we also had automatic forwarding from those addresses to the main organisers. This means if you send an email from your own account, you can cc e.g. the speakers@ account, so there's a shared log of the commnunication. If you're lucky people will respond with reply-all, so their response is also logged.
+
+## Dynogee
+
+We used [Dynogee](https://dynogee.com/) to generate social media images. This is a project by Martin Klepsch, who was a co-organiser of HoC in 2019, so he happily gave us access to this service. You give it a URL with a bunch of parameters (talk title, speakers, type of session, speaker image), and it'll generate a nice image that you can use a social media "unfurl", based on a custom branded template he had set up.
+
+Example Dynogee image:
+
+![](https://dynogee.com/gen?id=xqxdvgzswovkl2c&speaker=Anna+Colom&title=From+hype+to+responsibility%3A+what+works+and+matters+for+whom+in+data+and+AI%3F&type=Keynote&img=https%3A//2024.heartofclojure.eu/img/speakers/anna-colom.png%3Fv%3D1659574434)

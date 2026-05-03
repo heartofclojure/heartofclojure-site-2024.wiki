@@ -59,6 +59,8 @@ For sponsors we started with a long list of potential sponsors/prospects, and ke
 - Status (confirmed, brochure sent, follow-up sent, declined)
 - Sponsor tier
 
+Spreadsheets worked relatively well for these things, and gave us a shared source of truth. Other things we tracked in spreadsheets were volunteers, work shifts, accomodation.
+
 ## Newsletter: Ghost
 
 In 2019 we used Mailchimp, and then lost our mailing list when we didn't log in for a few years... in 2024 we used the Gaiwan Ghost instance (sort of an open source Substack). We embedded a sign-up form on the conference website.

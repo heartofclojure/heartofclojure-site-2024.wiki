@@ -38,6 +38,8 @@ Apart from Ti.to, Discord is the only commercial/corporate app we depended on. D
 
 As in 2019 we used a simple [github-pages based site](https://github.com/heartofclojure/heartofclojure-site-2024) using the Jekyll static site generator. It's just handlebars/moustache style HTML templates, and YAML files (with speakers, sponsors, organisers, hosts, etc.). This made it easy for people to jump in and make changes, including people who aren't necessarily proficient in Clojure, like a designer. To automate e.g. speaker/talk pages it was just a matter of generating YAML files from the Pretalx data.
 
+In 2019 we had the website on the top level domain, and then afterwards moved it to https://2019.heartofclojure.eu. For 2024 we immediately created a subdomain with the year, and made the top-level domain forward, so links wouldn't break in the future.
+
 ## Google Sheets
 
 We had a bunch of things in Google sheets, this was mostly to keep track of people, sponsors, and accomodation. There are a lot of "flags" to track, e.g.

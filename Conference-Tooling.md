@@ -20,6 +20,48 @@ It has a check-in app/API where you can check people in based on QR code or tick
 
 ## Attendee app: Compass
 
+In the lead-up to HoC 2024 we developed [Compass](https://github.com/GaiwanTeam/compass) as an attendee companion app. Compass is heavily inspired by the old [EuruCamp Activities app](https://github.com/eurucamp/eurucamp-activities). It serves a few different purposes.
+
+In the first place it's a schedule app, attendees can see the talks, workshops, and activities on the schedule. They can sign up for activities, and see how many spots are still available. 
+
+Attendees can also create their own activities, this was a big part of the HoC formula. Create space for people to just do stuff together. Go climbing, go shop for presents, do circus stuff, hold a book swap, an emacs user group, etc.
+
+We integrated Compass with both Discord and Ti.to. People would authenticate (log in) using Discord. When they did, we would automatically add their Discord user to the HoC discord. They could then input their Ti.to ticket code, this allowed us to see if they were a regular attendee, a sponsor, on organiser, a volunteer, and assign them roles accordingly in Discord. So e.g. speakers would get access to the speaker lounge channel, sponsors to the sponsor helpdesk, etc.
+
+## Discord
+
+We used discord for chat, and also for live streaming the talks. Anyone with a valid ticket (regular or online-only) got access to the channel where we streamed the talks.
+
+Apart from Ti.to, Discord is the only commercial/corporate app we depended on. Discord can be a little confusing at first, but it is genuinely good at what it does. The permission system is fine-grained and automatable, which served us well. There are good moderation capabilities built-in. We much prefer it over slack. There's nothing in the open source world that compares.
+
+## Website: Jekyll on GH pages
+
+As in 2019 we used a simple [github-pages based site](https://github.com/heartofclojure/heartofclojure-site-2024) using the Jekyll static site generator. It's just handlebars/moustache style HTML templates, and YAML files (with speakers, sponsors, organisers, hosts, etc.). This made it easy for people to jump in and make changes, including people who aren't necessarily proficient in Clojure, like a designer. To automate e.g. speaker/talk pages it was just a matter of generating YAML files from the Pretalx data.
+
+## Google Sheets
+
+We had a bunch of things in Google sheets, this was mostly to keep track of people, sponsors, and accomodation. There are a lot of "flags" to track, e.g.
+
+- Has the speaker confirmed that they're attending?
+- Have they joined Discord?
+- Have they claimed their speaker ticket?
+- Have we received their travel receipt?
+- Has their travel been refunded?
+- Did they buy a ticket before they got accepted as a speaker, and has that been refunded?
+- Do they want a double or a twin bed room?
+- When are they arriving/departing? How many days of lodging do we pay for them? Which hotel are they in?
+
+For sponsors we started with a long list of potential sponsors/prospects, and kept track of 
+
+- Who is contacting them?
+- Contact person/email on the sponsor side
+- When were they last contacted?
+- Status (confirmed, brochure sent, follow-up sent, declined)
+- Sponsor tier
+
+## Newsletter: Ghost
+
+In 2019 we used Mailchimp, and then lost our mailing list when we didn't log in for a few years... in 2024 we used the Gaiwan Ghost instance (sort of an open source Substack). We embedded a sign-up form on the conference website.
 
 ## HoC glue CLI tool
 
@@ -40,3 +82,6 @@ SUBCOMMANDS
   tito <codes|do-email-signups>                                     Ti.to ticketing                     
   compass <export>                                                  Utilities related to the compass app
 ```
+
+This is in a private repo, but I may try to open up some or all of it. The idea is to have a Clojure repo with utility namespaces connecting it to all the different services we are using, so that a lot of the tedium can easily be automated, and either done ad-hoc from a REPL, or in a reusable way through a CLI app.
+

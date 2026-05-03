@@ -14,6 +14,8 @@ It has an API, which we made good use of.
 
 We use [Ti.to](https://ti.to/home) for ticketing. They're an Irish company rooted in the Ruby community. I've met one of their founders, Paul. They're good people. Since the first HoC in 2019 our account has been flagged as a "community" event, meaning we get a reduced ticketing fee. We use Stripe for payment, which also comes with a fee.
 
+Stripe is fine for the vast majority of people. Some Germans will be incredulous that there's no paypal, some Dutch people will ask to pay via IBAN, we accomodated where we could. (Paypal: no, IBAN: ok).
+
 We're very happy about Ti.to. It lets you elegantly handle things like early bird tickets, custom discounts, takes care of VAT, etc. It also has an accessible API, which we made good use of.
 
 It has a check-in app/API where you can check people in based on QR code or ticket code entered manually. We kept it lo-fi and just had a printed list of attendees and a box of premade attendee badges at the entrance.

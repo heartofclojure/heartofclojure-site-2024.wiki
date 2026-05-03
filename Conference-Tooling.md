@@ -87,3 +87,37 @@ SUBCOMMANDS
 
 This is in a private repo, but I may try to open up some or all of it. The idea is to have a Clojure repo with utility namespaces connecting it to all the different services we are using, so that a lot of the tedium can easily be automated, and either done ad-hoc from a REPL, or in a reusable way through a CLI app.
 
+One of the most helpful things here is the email template system. Based on the information from Pretalx, and information pulled from Google sheets, we could generate emails to all the speakers, here's a snippet of an email template.
+
+```markdown
+Hi {{first-name}},
+
+Thank you for your submission "{{title}}" to Heart of Clojure! Congratulations, you're in 🎉! We're really excited to have you! You should have received a confirmation email last weekend, but it seems we had some delivery problems. Don't worry, everything you need to know is in this email.
+
+{% if not confirmed? %}
+For starters, please confirm your talk, so that we know you have seen this email, and that we can still count on you
+
+- [https://cfp.heartofclojure.eu/heart-of-clojure-2024/me/submissions/{{talk-code}}/confirm](https://cfp.heartofclojure.eu/heart-of-clojure-2024/me/submissions/{{talk-code}}/confirm)
+{% endif %}
+
+# 💫 Sharing
+
+If you want to share the good news (say, on social media, in a newsletter, or in online communities you're part of), you can use this link: [{{talk-link}}]({{talk-link}})
+
+This will unfurl to contain a nice image with your face, name, and talk title. (Once it is live, it may not yet be.)
+
+Last but not least, here's a link for a 5% discount, which can be used 10 times. This is for you to share as you like. Send it to 10 friends, post it online, use it however you see fit: [{{discount-link}}]({{discount-link}})
+
+# 📝 Checklist
+
+- [Confirm your submission](https://cfp.heartofclojure.eu/heart-of-clojure-2024/me/submissions/{{talk-code}}/confirm)
+{% if not abstract? %}- [Check abstract](https://cfp.heartofclojure.eu/heart-of-clojure-2024/me/submissions/{{talk-code}}/)
+{% endif %}{% if not bio? %}- [Check biography](https://cfp.heartofclojure.eu/heart-of-clojure-2024/me/)
+{% endif %}{% if not avatar? %}- [Upload avatar](https://cfp.heartofclojure.eu/heart-of-clojure-2024/me/)
+{% endif %}- Post to social media (`{{talk-link}}`)
+- Share your discount link (`{{discount-link}}`)
+- [Register your speaker ticket on Ti.to](https://ti.to/heart-of-clojure/2024/with/speaker)
+- [Book travel and upload receipts](https://cfp.heartofclojure.eu/heart-of-clojure-2024/me/)
+- [Sign up for Discord](https://discord.gg/9EX2B6AJ7u)
+```
+

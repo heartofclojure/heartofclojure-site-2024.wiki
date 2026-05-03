@@ -87,6 +87,8 @@ SUBCOMMANDS
 
 This is in a private repo, but I may try to open up some or all of it. The idea is to have a Clojure repo with utility namespaces connecting it to all the different services we are using, so that a lot of the tedium can easily be automated, and either done ad-hoc from a REPL, or in a reusable way through a CLI app.
 
+### Email system
+
 One of the most helpful things here is the email template system. Based on the information from Pretalx, and information pulled from Google sheets, we could generate emails to all the speakers, here's a snippet of an email template.
 
 ```markdown
@@ -121,3 +123,20 @@ Last but not least, here's a link for a 5% discount, which can be used 10 times.
 - [Sign up for Discord](https://discord.gg/9EX2B6AJ7u)
 ```
 
+This would then create draft emails in FastMail, which I would review, sometimes add a personal note to, and then send. This meant that we had really good and clear communication with speakers, they felt like they were taken care of, and we minimised the amount of "chasing" and checking we had to do for all the little things we needed from them.
+
+We also used this to contact mentors/mentees, and to send several more emails to speakers.
+
+### Tito integration
+
+We used this to generate discount codes for sponsors and speakers, to pull out lists of attendees, and to summarise some of the questions people answer in Ti.to, e.g. get everyone who ticked the box saying they want to be on the mailing list, and then add them.
+
+### Pretalx integration
+
+Pretalx was the source of truth for the speakers, from there we would generate site pages, import the sessions into Compass, and also copy some of the speaker info into the speaker google sheet.
+
+We pulled the speaker avatars from Pretalx, resised them for the site, and for sessions with multiple speakers, used some Clojure/Java interop code to combine them into a single image for the session.
+
+### Dynogee
+
+We used [Dynogee](https://dynogee.com/) to generate social media images. This is a project by Martin Klepsch, who was a co-organiser of HoC in 2019, so he happily gave us access to this service. You give it a URL with a bunch of parameters (talk title, speakers, type of session, speaker image), and it'll generate a nice image that you can use a social media "unfurl".
